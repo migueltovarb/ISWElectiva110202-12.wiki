@@ -1,0 +1,9 @@
+Restricción de Negocio | Descripción | Usuario que expresa esta restricción | Justificación
+-- | -- | -- | --
+Horario de operación | Los pedidos solo pueden realizarse dentro del horario de atención establecido. | Clientes | Garantizar que la operación del negocio se realice en los horarios planificados, evitando problemas logísticos y de disponibilidad.
+Política de cancelación y reembolsos | Un pedido solo puede cancelarse si aún no ha sido preparado. No se permiten reembolsos una vez entregado. | Clientes | Prevenir pérdidas económicas y garantizar una gestión eficiente de los pedidos.
+Manejo de inventario | No se pueden vender productos si un ingrediente esencial está agotado. | Empresas | Evitar problemas de servicio y garantizar la disponibilidad de los productos ofrecidos.
+Regulación de descuentos y promociones | Los descuentos solo aplican antes del pago y no pueden combinarse entre sí. | Clientes | Prevenir abusos en el uso de promociones y asegurar la sostenibilidad del negocio.
+Roles y permisos de empleados | Solo los administradores pueden modificar el menú, asignar pedidos y cambiar roles de usuario. | Empresas | Garantizar la seguridad y la correcta gestión de la plataforma sin alteraciones no autorizadas.
+Facturación y cumplimiento legal | Todas las transacciones deben generar una factura electrónica. | Empresas | Cumplir con las normativas fiscales vigentes y garantizar la transparencia financiera.
+Reseñas y comentarios de usuarios | Los comentarios y reseñas deben pasar por filtros de contenido inapropiado. | Clientes | Evitar publicaciones ofensivas o falsas que puedan afectar la reputación del negocio.

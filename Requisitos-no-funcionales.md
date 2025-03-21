@@ -1,7 +1,9 @@
 1. Seguridad
 2. Rendimiento
-3. Disponibilidad y Confiabilidad
-4. Mantenibilidad y Evolución
-5. Usabilidad
-6. Compatibilidad e Integración
-7. Auditoría y Trazabilidad
+3. Usabilidad
+4. Escalabilidad
+5. Mantenibilidad
+6. Disponibilidad
+7. Portabilidad
+8. Auditoria
+9. Privacidad

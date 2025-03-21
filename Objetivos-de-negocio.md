@@ -1,137 +1,125 @@
-## 1. Aumentar las Ventas y la Rentabilidad
-Estrategias:
+### ✅ Objetivo General
 
-✅**Facilitar el proceso de compra**
+Desarrollar e implementar una plataforma digital integral que optimice la experiencia de compra de los clientes, mejore la eficiencia operativa del restaurante y asegure el cumplimiento normativo, con el propósito de incrementar las ventas y fortalecer la competitividad del negocio en el mercado digital.
 
-•Implementar un flujo de compra optimizado con menos pasos y opciones preguardadas (dirección, método de pago).
 
-•Agregar la función de "Reordenar pedidos anteriores" con un solo clic.
+### ✅ Objetivos Específicos
 
-✅**Incentivar compras recurrentes**
+## 1. Incrementar las Ventas Digitales del Restaurante
 
-•Implementar cupones y programas de fidelización (descuentos por compras frecuentes).
+### Formulación:
+Incrementar en un 25% las ventas del restaurante a través de la implementación de una plataforma de pedidos online, en un período de 6 meses posteriores al lanzamiento.
 
-•Enviar notificaciones personalizadas con promociones basadas en el historial de compras del usuario.
+### Indicadores:
 
-✅ **Aumentar la conversión con un catálogo atractivo**
+• Volumen de ventas online.
 
-•Incluir imágenes de alta calidad y descripciones detalladas en el menú.
+• Cantidad de pedidos por canal digital.
 
-•Permitir filtros avanzados (por tipo de comida, ingredientes, ofertas, etc.) para que los clientes encuentren rápidamente lo que buscan.
 
-✅ **Optimizar la estrategia de precios**
+## 2. Mejorar la Experiencia del Cliente en el Proceso de Compra
 
-•Implementar estrategias de precios dinámicos según la demanda.
+### Formulación:
+Diseñar una interfaz de usuario intuitiva y accesible que permita a los clientes realizar un pedido en menos de 5 minutos, desde cualquier dispositivo, con el fin de mejorar la satisfacción del cliente en un 20% en los primeros 3 meses de uso.
 
-•Ofrecer descuentos en productos con baja rotación para mejorar ventas.
+### Indicadores:
 
+• Tiempos promedio de compra.
 
-## 2. Optimizar la Experiencia del Cliente
-Estrategias:
+• Resultados de encuestas de satisfacción.
 
-✅ **Garantizar una navegación rápida y fluida**
 
-•Utilizar carga en caché y optimización de imágenes para reducir tiempos de espera.
+## 3. Garantizar la Seguridad y Confidencialidad de los Datos Personales
 
-•Implementar un diseño responsive para que la plataforma sea accesible desde cualquier 
-dispositivo.
+###  Formulación:
+Implementar medidas de seguridad informática que aseguren el cumplimiento de la Ley de Protección de Datos Personales, garantizando el 100% de la encriptación de los datos personales y financieros de los usuarios desde el inicio de la operación de la plataforma.
 
-✅ **Implementar seguimiento en tiempo real de pedidos**
+### Indicadores:
 
-•Permitir a los clientes ver el estado del pedido en vivo: 
- o "En preparación", "En camino", "Entregado".
- o Notificaciones automáticas cuando cambia el estado del pedido.
+• Auditorías de cumplimiento legal.
 
-•Incluir un mapa en vivo con la ubicación del repartidor (si aplica).
+• Incidentes de seguridad reportados.
 
-✅ **Personalización en pedidos y métodos de pago**
 
-•Permitir que los clientes guarden direcciones favoritas y métodos de pago.
+## 4. Aumentar la Disponibilidad y Confiabilidad del Servicio
 
-•Ofrecer opciones de personalización en los platillos (sin cebolla, extra queso, etc.).
+###  Formulación:
+Asegurar la operación continua de la plataforma con un nivel de disponibilidad del 99.9%, brindando soporte al cliente las 24 horas del día, durante los 365 días del año, para garantizar la continuidad del negocio y la atención de pedidos en todo momento.
 
-✅ **Ofrecer soporte en tiempo real**
+### Indicadores:
 
-•Implementar un chat en vivo con soporte automatizado y asistencia humana en horarios clave.
+• Tiempo de disponibilidad del sistema.
 
-•Permitir que los clientes adjunten imágenes o capturas de pantalla en sus consultas.
+• Reportes de incidencias técnicas.
 
 
-## 3. Mejorar la Eficiencia Operativa
-Estrategias:
+## 5. Facilitar la Escalabilidad del Negocio en Entornos Digitales
 
-✅ **Optimizar la gestión de pedidos**
+### Formulación:
+Desarrollar una plataforma que soporte el aumento progresivo de usuarios y pedidos simultáneos, alcanzando la capacidad de gestionar 1,000 pedidos concurrentes en eventos de alta demanda, en un plazo no mayor a 12 meses.
 
-•Implementar un dashboard en tiempo real para los administradores con el estado de cada pedido.
+### Indicadores:
 
-•Permitir a los repartidores actualizar el estado del pedido con un solo clic.
+• Número de pedidos gestionados en eventos de alta concurrencia.
 
-•Asignar pedidos automáticamente a repartidores disponibles según su ubicación.
+• Tiempo de respuesta bajo carga alta.
 
-✅ **Automatizar el control de inventario**
 
-•Sincronización del inventario con los pedidos realizados.
+## 6. Optimizar los Procesos Administrativos y de Gestión
 
-•Notificaciones automáticas cuando un ingrediente esté a punto de agotarse.
+### Formulación:
+Implementar un panel de administración que permita actualizar en tiempo real los productos, precios y descripciones del menú, sin necesidad de interrumpir la operación, logrando una reducción del 30% en los tiempos administrativos en los primeros 3 meses.
 
-✅ **Facilitar la administración de usuarios y roles**
+### Indicadores:
 
-•Sistema de roles y permisos bien definidos (cliente, repartidor, administrador).
+• Tiempo de actualización de productos.
 
-•Permitir a los administradores bloquear o suspender usuarios en caso de incumplimiento de normas.
+• Eficiencia en la gestión de menús.
 
-✅ **Mejorar la gestión financiera**
 
-•Exportación de reportes de ventas en formatos como PDF, CSV, Excel.
+## 7. Cumplir con la Legislación Vigente en Materia de Comercio Electrónico y Protección de Datos
 
-•Análisis de tendencias de ventas con gráficos y métricas clave.
+### Formulación:
+Garantizar que la plataforma digital cumpla al 100% con la legislación nacional e internacional de comercio electrónico, privacidad y protección de datos, facilitando procesos como la eliminación de datos personales en un plazo máximo de 15 días hábiles.
 
+### Indicadores:
 
-## 4. Garantizar la Seguridad y Confianza
-Estrategias:
+• Cumplimiento normativo.
 
-✅ **Implementar autenticación segura**
+• Auditorías legales y de protección de datos.
 
-•Uso de JWT para sesiones seguras y autenticación de dos factores (2FA) para administradores.
 
-•Cifrado de contraseñas antes de almacenarlas en la base de datos.
+## 8. Fomentar la Fidelización de Clientes mediante Programas de Recompensas
 
-✅ Proteger transacciones y datos sensibles
-•Cumplimiento con normativas de seguridad PCI-DSS para pagos electrónicos.
+### Formulación:
+Establecer un sistema de fidelización digital que incremente la tasa de recurrencia de compra de clientes frecuentes en un 20% durante el primer año de implementación del sistema.
 
-•Implementación de medidas contra ataques como SQL Injection, XSS y CSRF.
+### Indicadores:
 
-✅ **Control de accesos y auditoría**
-•Registro de todas las acciones de los administradores (cambios en el menú, ajustes de precios, etc.).
+• Número de clientes recurrentes.
 
-•Alertas en caso de intentos sospechosos de acceso.
+• Participación en programas de fidelización.
 
 
-## 5. Ampliar la Base de Clientes y Fidelización
-Estrategias:
+## 9. Ampliar el Alcance del Servicio a Nivel Regional
 
-✅ **Ofrecer métodos de pago flexibles**
+### Formulación:
+Expandir la cobertura del servicio digital a nuevas áreas geográficas, logrando operar en al menos 5 localidades/regiones adicionales en un plazo de 2 años, a través de la plataforma de pedidos y entregas.
 
-•Aceptar múltiples formas de pago: tarjeta, efectivo, PayPal, transferencias bancarias.
+### Indicadores:
 
-•Permitir pagos divididos entre varios clientes en pedidos grupales.
+• Zonas de operación activas.
 
-✅ **Facilitar compras grupales**
+• Ventas generadas en nuevas zonas.
 
-•Opción para compartir un carrito de compra con amigos.
 
-•Permitir que cada usuario agregue productos y pague su parte por separado.
+## 10. Posicionar la Marca en el Mercado Digital
 
-✅ **Fomentar la interacción con reseñas y calificaciones**
-# 
-•Sistema de calificación por estrellas y comentarios en los pedidos.
+### Formulación:
+Consolidar la presencia del restaurante en el entorno digital a través de la plataforma, alcanzando un reconocimiento de marca del 50% en el segmento de mercado objetivo, en los primeros 12 meses posteriores al lanzamiento de la plataforma.
 
-•Posibilidad de que los administradores respondan reseñas para mejorar la reputación del negocio.
+### Indicadores:
 
-✅ **Estrategia de marketing digital**
+• Métricas de reconocimiento de marca.
 
-•Envío de promociones personalizadas basadas en el comportamiento del usuario.
-
-•Campañas de correo electrónico y redes sociales con descuentos exclusivos.
-
-•Programas de recompensa por referidos: descuentos para clientes que inviten amigos.
+• Engagement en redes sociales y plataformas digitales.

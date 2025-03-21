@@ -26,7 +26,7 @@ La autenticación debe implementarse con JWT y autenticación de dos factores (2
 Protección de datos personales
 Descripción de la restricción | Usuario que expresa esta restricción | Justificación para esta restricción
 -- | -- | --
-Los datos personales de los usuarios deben estar protegidos conforme a normativas como GDPR y CCPA. | Clientes | Garantizar la privacidad y seguridad de los datos de los usuarios, evitando el mal uso de la información.
+Los datos personales de los usuarios deben estar protegidos | Clientes | Garantizar la privacidad y seguridad de los datos de los usuarios, evitando el mal uso de la información.
 
 
 ## Gestión de pedidos

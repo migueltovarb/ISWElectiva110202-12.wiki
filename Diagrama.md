@@ -9,3 +9,7 @@
 # _**Vista de despliegue**_
 
 ![image](https://github.com/user-attachments/assets/e5f3fec5-214a-47a9-b387-62cdbf94267f)
+
+# _**Vista de desarrollo**_
+
+![Component Diagram2](https://github.com/user-attachments/assets/efa29804-063f-41f3-b203-c76edace0ec1)

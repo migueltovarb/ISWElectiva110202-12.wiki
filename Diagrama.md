@@ -6,3 +6,6 @@
 
 ![Component Diagram1](https://github.com/user-attachments/assets/d82c95ca-1eff-4c63-b71d-6c0ecbbb4046)
 
+# _**Vista de despliegue**_
+
+![image](https://github.com/user-attachments/assets/e5f3fec5-214a-47a9-b387-62cdbf94267f)

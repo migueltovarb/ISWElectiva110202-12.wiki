@@ -1,1 +1,0 @@
-https://github.com/migueltovarb/ISWElectiva110202-12/wiki/Requisitos-funcionales

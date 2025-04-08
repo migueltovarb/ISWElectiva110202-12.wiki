@@ -1,11 +1,9 @@
-# 📚 Lineamientos de Documentación
-
-## 📋 Requisitos
+# 📋 Requisitos
 - [🧩 Requisitos funcionales](Requisitos-funcionales)
 - [🚫 Requisitos no funcionales](Requisitos-no-funcionales)
 - [🗺 User Story Mapping](User-StoryMap)
 
-## 🏗 Arquitectura
+# 🏗 Arquitectura
 - [🎯 Objetivos de negocio](Objetivos-de-negocio)
 - [🖥 Restricciones de la plataforma](Restricciones-de-la-plataforma)
 - [📜 Restricciones de negocio](Restricciones-de-negocio)

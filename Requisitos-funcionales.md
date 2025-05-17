@@ -10,7 +10,6 @@
 |HU-08|[Guardar Métodos de Pago](https://github.com/migueltovarb/ISWElectiva110202-12/issues/8)|
 |HU-09|[Ver Historial de Pedidos](https://github.com/migueltovarb/ISWElectiva110202-12/issues/9)|
 |HU-10|[Dejar Reseña de un Pedido](https://github.com/migueltovarb/ISWElectiva110202-12/issues/10)|
-|HU-11|[Aplicar Cupones de Descuento](https://github.com/migueltovarb/ISWElectiva110202-12/issues/11)|
 |HU-12|[Recuperación de Contraseña](https://github.com/migueltovarb/ISWElectiva110202-12/issues/12)|
 |HU-13|[Compartir Pedido con Amigos](https://github.com/migueltovarb/ISWElectiva110202-12/issues/13)|
 |HU-14|[Editar Información Personal](https://github.com/migueltovarb/ISWElectiva110202-12/issues/14)|

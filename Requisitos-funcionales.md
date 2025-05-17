@@ -11,7 +11,6 @@
 |HU-09|[Ver Historial de Pedidos](https://github.com/migueltovarb/ISWElectiva110202-12/issues/9)|
 |HU-10|[Dejar Reseña de un Pedido](https://github.com/migueltovarb/ISWElectiva110202-12/issues/10)|
 |HU-12|[Recuperación de Contraseña](https://github.com/migueltovarb/ISWElectiva110202-12/issues/12)|
-|HU-13|[Compartir Pedido con Amigos](https://github.com/migueltovarb/ISWElectiva110202-12/issues/13)|
 |HU-14|[Editar Información Personal](https://github.com/migueltovarb/ISWElectiva110202-12/issues/14)|
 |HU-15|[Contactar Soporte](https://github.com/migueltovarb/ISWElectiva110202-12/issues/15)|
 |HU-16|[Iniciar Sesión como Administrador](https://github.com/migueltovarb/ISWElectiva110202-12/issues/16)|
@@ -22,11 +21,6 @@
 |HU-21|[Gestionar Usuarios y Roles](https://github.com/migueltovarb/ISWElectiva110202-12/issues/21)|
 |HU-22|[Revisar Opiniones y Calificaciones](https://github.com/migueltovarb/ISWElectiva110202-12/issues/22)|
 |HU-23|[Ver Reportes de Ventas y Estadísticas](https://github.com/migueltovarb/ISWElectiva110202-12/issues/23)|
-|HU-24|[Controlar el Inventario de Ingredientes](https://github.com/migueltovarb/ISWElectiva110202-12/issues/24)|
-|HU-25|[Configurar Costos de Envío](https://github.com/migueltovarb/ISWElectiva110202-12/issues/25)|
-|HU-26|[Gestionar Cupones y Descuentos](https://github.com/migueltovarb/ISWElectiva110202-12/issues/26)|
-|HU-27|[Administrar Horarios de Atención](https://github.com/migueltovarb/ISWElectiva110202-12/issues/27)|
-|HU-28|[Bloquear o Suspender Usuarios](https://github.com/migueltovarb/ISWElectiva110202-12/issues/28)|
 |HU-29|[Exportar Datos de Ventas](https://github.com/migueltovarb/ISWElectiva110202-12/issues/29)|
-|HU-30|[Auditar Cambios en la Plataforma](https://github.com/migueltovarb/ISWElectiva110202-12/issues/30)|
+
 

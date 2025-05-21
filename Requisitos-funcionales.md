@@ -10,17 +10,17 @@
 |HU-08|[Guardar Métodos de Pago](https://github.com/migueltovarb/ISWElectiva110202-12/issues/8)|
 |HU-09|[Ver Historial de Pedidos](https://github.com/migueltovarb/ISWElectiva110202-12/issues/9)|
 |HU-10|[Dejar Reseña de un Pedido](https://github.com/migueltovarb/ISWElectiva110202-12/issues/10)|
-|HU-12|[Recuperación de Contraseña](https://github.com/migueltovarb/ISWElectiva110202-12/issues/12)|
-|HU-14|[Editar Información Personal](https://github.com/migueltovarb/ISWElectiva110202-12/issues/14)|
-|HU-15|[Contactar Soporte](https://github.com/migueltovarb/ISWElectiva110202-12/issues/15)|
-|HU-16|[Iniciar Sesión como Administrador](https://github.com/migueltovarb/ISWElectiva110202-12/issues/16)|
-|HU-17|[Administrar el Menú del Restaurante](https://github.com/migueltovarb/ISWElectiva110202-12/issues/17)|
-|HU-18|[Gestionar Pedidos en Tiempo Real](https://github.com/migueltovarb/ISWElectiva110202-12/issues/18)|
-|HU-19|[Asignar Pedidos a Repartidores](https://github.com/migueltovarb/ISWElectiva110202-12/issues/19)|
-|HU-20|[Configurar Métodos de Pago Aceptados](https://github.com/migueltovarb/ISWElectiva110202-12/issues/20)|
-|HU-21|[Gestionar Usuarios y Roles](https://github.com/migueltovarb/ISWElectiva110202-12/issues/21)|
-|HU-22|[Revisar Opiniones y Calificaciones](https://github.com/migueltovarb/ISWElectiva110202-12/issues/22)|
-|HU-23|[Ver Reportes de Ventas y Estadísticas](https://github.com/migueltovarb/ISWElectiva110202-12/issues/23)|
-|HU-29|[Exportar Datos de Ventas](https://github.com/migueltovarb/ISWElectiva110202-12/issues/29)|
+|HU-11|[Recuperación de Contraseña](https://github.com/migueltovarb/ISWElectiva110202-12/issues/12)|
+|HU-13|[Editar Información Personal](https://github.com/migueltovarb/ISWElectiva110202-12/issues/14)|
+|HU-14|[Contactar Soporte](https://github.com/migueltovarb/ISWElectiva110202-12/issues/15)|
+|HU-15|[Iniciar Sesión como Administrador](https://github.com/migueltovarb/ISWElectiva110202-12/issues/16)|
+|HU-16|[Administrar el Menú del Restaurante](https://github.com/migueltovarb/ISWElectiva110202-12/issues/17)|
+|HU-17|[Gestionar Pedidos en Tiempo Real](https://github.com/migueltovarb/ISWElectiva110202-12/issues/18)|
+|HU-18|[Asignar Pedidos a Repartidores](https://github.com/migueltovarb/ISWElectiva110202-12/issues/19)|
+|HU-19|[Configurar Métodos de Pago Aceptados](https://github.com/migueltovarb/ISWElectiva110202-12/issues/20)|
+|HU-20|[Gestionar Usuarios y Roles](https://github.com/migueltovarb/ISWElectiva110202-12/issues/21)|
+|HU-21|[Revisar Opiniones y Calificaciones](https://github.com/migueltovarb/ISWElectiva110202-12/issues/22)|
+|HU-22|[Ver Reportes de Ventas y Estadísticas](https://github.com/migueltovarb/ISWElectiva110202-12/issues/23)|
+|HU-23|[Exportar Datos de Ventas](https://github.com/migueltovarb/ISWElectiva110202-12/issues/29)|
 
 

@@ -12,7 +12,7 @@
 
 # _**Vista de desarrollo**_
 
-![Component Diagram2](https://github.com/user-attachments/assets/efa29804-063f-41f3-b203-c76edace0ec1)
+![Diagramas](https://github.com/user-attachments/assets/930f7dea-64fa-4e85-adc3-d0c87c256003)
 
 # _**Vista de informacion**_
 

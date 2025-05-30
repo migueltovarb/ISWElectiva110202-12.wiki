@@ -1,4 +1,3 @@
-[User StoryMaps]
 https://miro.com/welcomeonboard/c0h4QXdkaGZwQm5EQk41YjA3aE14WnhkS0pMS1kxbDA5b3lOdDllV1plYUt6VEdIa0Z1bDVTa0hlbjdmY3M2bTVyVFVPY0xaWVd5MWpEK3FWZ21oT0lWZDBEeFJwQ0NKbGJMaXRXeDQzSzE1RWIrUjdHVXZtdDlDZG1JdnNmczlnbHpza3F6REdEcmNpNEFOMmJXWXBBPT0hdjE=?share_link_id=436701820594
 
 ![USM](https://github.com/user-attachments/assets/b59e6122-cc4c-4a1e-b2f2-c279d3c3f43d)

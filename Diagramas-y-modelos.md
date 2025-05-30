@@ -16,4 +16,6 @@
 
 # _**Vista de informacion**_
 
-![vista de informacion](https://github.com/user-attachments/assets/d0f02143-5f64-41ce-b616-462c408d8b4b)
+![Untitled](https://github.com/user-attachments/assets/408f1efa-5bd8-4cb5-9248-b8efd59fdbc2)
+
+

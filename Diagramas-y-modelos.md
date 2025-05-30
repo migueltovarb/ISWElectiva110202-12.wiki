@@ -1,6 +1,6 @@
 # _**Vista de contexto**_
 
-![DiagramaContexto drawio](https://github.com/user-attachments/assets/904ae499-e353-40b8-9392-571fa03d799b)
+![diagrama de contexto-Página-1 drawio (2)](https://github.com/user-attachments/assets/e4e6d72b-78d6-4e23-888e-b3a6bb5d4099)
 
 # _**Vista funcional**_
 

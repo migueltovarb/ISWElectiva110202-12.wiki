@@ -10,6 +10,7 @@
 - [✅ Escenarios de calidad](Escenarios-de-calidad)
 - [🌳 Árbol de utilidad](Árbol-de-utilidad)
 - [🧰 Diagramas y Modelos](Diagramas-y-Modelos)
+- [Cálculo Velocidad](Cálculo-Velocidad)
 
 # Videos
 - [Videos Weekly](Videos-Weekly)
